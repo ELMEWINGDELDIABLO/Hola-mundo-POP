@@ -1,0 +1,11 @@
+lass Saludo:  # Creamos una clase llamada Saludo
+    def __init__(self, mensaje):  # Esto guarda el mensaje en el objeto
+        self.mensaje = mensaje
+
+    def mostrar(self):  # Esto sabe mostrar el mensaje
+        print(self.mensaje)
+
+
+# --- Aquí usamos la clase ---
+saludo = Saludo("Hola, mundo")  # Creamos un objeto con el mensaje
+saludo.mostrar()  # El objeto muestra el mensaje
